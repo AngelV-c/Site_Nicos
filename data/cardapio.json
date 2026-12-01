@@ -48,7 +48,7 @@
       "preco": "R$ 523,00"
     }
   ],
-  "atualizado_por": "angeloarturvilani",
+  "atualizado_por": "Luis Vilani",
   "massas": [
     {
       "id": "massas-talharim-aos-frutos-do-mar",
@@ -291,7 +291,7 @@
     {
       "id": "peixes-peixe-nicos",
       "nome": "Peixe Nicos",
-      "preco": "R$ 289,00"
+      "preco": "R$ 303,00"
     },
     {
       "id": "peixes-salmao-ao-molho-de-maracuja",
@@ -316,17 +316,17 @@
     {
       "id": "peixes-congrio-a-belle-meuniere",
       "nome": "Côngrio à Belle Meuniére",
-      "preco": "R$ 289,00"
+      "preco": "R$ 308,00"
     },
     {
       "id": "peixes-congrio-a-portuguesa",
       "nome": "Côngrio à Portuguesa",
-      "preco": "R$ 289,00"
+      "preco": "R$ 303,00"
     },
     {
       "id": "peixes-congrio-baden-baden",
       "nome": "Côngrio Baden Baden",
-      "preco": "R$ 289,00"
+      "preco": "R$ 308,00"
     },
     {
       "id": "peixes-moqueca-de-frutos-do-mar",
@@ -346,7 +346,7 @@
     {
       "id": "peixes-garoupa-a-belle-meuniere",
       "nome": "Garoupa à Belle Meuniére",
-      "preco": "R$ 289,00"
+      "preco": "R$ 308,00"
     },
     {
       "id": "peixes-paella-valenciana",
@@ -383,12 +383,12 @@
       "preco": "R$ 28,00"
     }
   ],
-  "atualizado_em": "2026-12-01T19:07:09.157Z",
+  "atualizado_em": "2026-12-01T19:33:30.264Z",
   "camaroes": [
     {
       "id": "camaroes-camarao-a-nico-s",
       "nome": "Camarão à Nico's",
-      "preco": "R$ 289,00"
+      "preco": "R$ 303,00"
     },
     {
       "id": "camaroes-camarao-grelhado-grande",
@@ -398,7 +398,7 @@
     {
       "id": "camaroes-camarao-punta-del-este",
       "nome": "Camarão Punta Del Este",
-      "preco": "R$ 289,00"
+      "preco": "R$ 303,00"
     },
     {
       "id": "camaroes-strogonoff-de-camarao",
