@@ -1,11 +1,36 @@
 {
-  "atualizado_por": "",
-  "atualizado_em": "",
+  "frango": [
+    {
+      "id": "frango-saudade-de-casa",
+      "nome": "Saudade de Casa",
+      "preco": "R$ 87,00"
+    },
+    {
+      "id": "frango-frango-a-baden-baden",
+      "nome": "Frango à Baden Baden",
+      "preco": "R$ 141,00"
+    },
+    {
+      "id": "frango-frango-crocante",
+      "nome": "Frango Crocante",
+      "preco": "R$ 152,00"
+    },
+    {
+      "id": "frango-frango-a-parmeggiana",
+      "nome": "Frango à Parmeggiana",
+      "preco": "R$ 182,00"
+    },
+    {
+      "id": "frango-frango-grelhado",
+      "nome": "Frango Grelhado",
+      "preco": "R$ 141,00"
+    }
+  ],
   "especiais": [
     {
       "id": "especiais-sequencia-de-camarao",
       "nome": "Sequência de Camarão",
-      "preco": "R$ 478,00"
+      "preco": "R$ 477,00"
     },
     {
       "id": "especiais-sete-delicias",
@@ -21,6 +46,364 @@
       "id": "especiais-lagosta-nicos",
       "nome": "Lagosta Nicos",
       "preco": "R$ 523,00"
+    }
+  ],
+  "atualizado_por": "angeloarturvilani",
+  "massas": [
+    {
+      "id": "massas-talharim-aos-frutos-do-mar",
+      "nome": "Talharim aos Frutos do Mar",
+      "preco": "R$ 218,00"
+    },
+    {
+      "id": "massas-talharim-ao-molho-alfredo",
+      "nome": "Talharim ao Molho Alfredo",
+      "preco": "R$ 148,00"
+    },
+    {
+      "id": "massas-risoto-de-frutos-do-mar",
+      "nome": "Risoto de Frutos do Mar",
+      "preco": "R$ 237,00"
+    },
+    {
+      "id": "massas-spaguetti-ao-funghi",
+      "nome": "Spaguetti ao Funghi",
+      "preco": "R$ 152,00"
+    },
+    {
+      "id": "massas-spaguetti-da-casa",
+      "nome": "Spaguetti da Casa",
+      "preco": "R$ 237,00"
+    }
+  ],
+  "carnes": [
+    {
+      "id": "carnes-file-mignon-ao-molho-madeira",
+      "nome": "Filé Mignon ao Molho Madeira",
+      "preco": "R$ 263,00"
+    },
+    {
+      "id": "carnes-file-mignon-a-parmeggiana",
+      "nome": "Filé Mignon à Parmeggiana",
+      "preco": "R$ 273,00"
+    },
+    {
+      "id": "carnes-picanha-do-chefe",
+      "nome": "Picanha do Chefe",
+      "preco": "R$ 284,00"
+    },
+    {
+      "id": "carnes-contra-file-acebolado",
+      "nome": "Contra Filé Acebolado",
+      "preco": "R$ 240,00"
+    },
+    {
+      "id": "carnes-file-mignon-a-milanesa",
+      "nome": "Filé Mignon à Milanesa",
+      "preco": "R$ 262,00"
+    }
+  ],
+  "lanches": [
+    {
+      "id": "lanches-burguer-especial",
+      "nome": "Burguer Especial",
+      "preco": "R$ 65,00"
+    },
+    {
+      "id": "lanches-cheddar-burguer",
+      "nome": "Cheddar Burguer",
+      "preco": "R$ 60,00"
+    },
+    {
+      "id": "lanches-gales-burguer",
+      "nome": "Gales Burguer",
+      "preco": "R$ 63,00"
+    },
+    {
+      "id": "lanches-colizeu",
+      "nome": "Colizeu",
+      "preco": "R$ 75,00"
+    },
+    {
+      "id": "lanches-turbo",
+      "nome": "Turbo",
+      "preco": "R$ 65,00"
+    },
+    {
+      "id": "lanches-burguer-smash",
+      "nome": "Burguer Smash",
+      "preco": "R$ 60,00"
+    },
+    {
+      "id": "lanches-burguer-mariscal",
+      "nome": "Burguer Mariscal",
+      "preco": "R$ 75,00"
+    }
+  ],
+  "bebidas": [
+    {
+      "id": "bebidas-cervejas-600ml",
+      "nome": "Cervejas 600ml",
+      "preco": "a partir de R$ 23,00",
+      "i18n": "s.beb.cervejas.desc",
+      "detalhes_pt": "Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Heineken R$28 · Corona R$30",
+      "detalhes_en": "Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Heineken R$28 · Corona R$30",
+      "detalhes_es": "Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Heineken R$28 · Corona R$30"
+    },
+    {
+      "id": "bebidas-cerveja-artesanal",
+      "nome": "Cerveja Artesanal",
+      "preco": "R$ 38,00"
+    },
+    {
+      "id": "bebidas-long-necks-e-latas",
+      "nome": "Long Necks e Latas",
+      "preco": "a partir de R$ 12,00",
+      "i18n": "s.beb.longneck.desc",
+      "detalhes_pt": "Malzbier · Heineken · Heineken Zero · Corona long neck R$17 · Cerveja lata (Skol, Brahma) R$12",
+      "detalhes_en": "Malzbier · Heineken · Heineken Zero · Corona long neck R$17 · Canned beer (Skol, Brahma) R$12",
+      "detalhes_es": "Malzbier · Heineken · Heineken Zero · Corona long neck R$17 · Cerveza en lata (Skol, Brahma) R$12"
+    },
+    {
+      "id": "bebidas-refrigerantes-e-agua",
+      "nome": "Refrigerantes e Água",
+      "preco": "a partir de R$ 7,00",
+      "i18n": "s.beb.refri.desc",
+      "detalhes_pt": "Água com/sem gás R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tônica · Guaraná · Guaraná Zero R$12",
+      "detalhes_en": "Still/sparkling water R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tonic · Guaraná · Guaraná Zero R$12",
+      "detalhes_es": "Agua con/sin gas R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tónica · Guaraná · Guaraná Zero R$12"
+    },
+    {
+      "id": "bebidas-sucos-naturais",
+      "nome": "Sucos Naturais",
+      "preco": "R$ 16,00"
+    },
+    {
+      "id": "bebidas-caipirinhas",
+      "nome": "Caipirinhas",
+      "preco": "a partir de R$ 38,00",
+      "i18n": "s.beb.caipirinhas.desc",
+      "detalhes_pt": "Smirnoff · Steinhaeger · Bacardi · Cachaça · Vinho · Saquê R$38 · Absolut R$48",
+      "detalhes_en": "Smirnoff · Steinhaeger · Bacardi · Cachaça · Wine · Sake R$38 · Absolut R$48",
+      "detalhes_es": "Smirnoff · Steinhaeger · Bacardi · Cachaça · Vino · Sake R$38 · Absolut R$48"
+    },
+    {
+      "id": "bebidas-batidas",
+      "nome": "Batidas",
+      "preco": "a partir de R$ 45,00",
+      "i18n": "s.beb.batidas.desc",
+      "detalhes_pt": "Maracujá · Morango · Coco R$45 · Amarula R$50",
+      "detalhes_en": "Passion Fruit · Strawberry · Coconut R$45 · Amarula R$50",
+      "detalhes_es": "Maracuyá · Fresa · Coco R$45 · Amarula R$50"
+    },
+    {
+      "id": "bebidas-doses",
+      "nome": "Doses",
+      "preco": "a partir de R$ 28,00",
+      "i18n": "s.beb.doses.desc",
+      "detalhes_pt": "Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12 anos · Chivas 12 anos R$44 · Jack Daniel's R$48 · Gin Tônica R$45",
+      "detalhes_en": "Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12yr · Chivas 12yr R$44 · Jack Daniel's R$48 · Gin Tonic R$45",
+      "detalhes_es": "Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12 años · Chivas 12 años R$44 · Jack Daniel's R$48 · Gin Tónica R$45"
+    },
+    {
+      "id": "bebidas-carta-de-vinhos",
+      "nome": "Carta de Vinhos",
+      "preco": "Consulte o garçom"
+    }
+  ],
+  "kids": [
+    {
+      "id": "kids-papa-leguas",
+      "nome": "Papa Léguas",
+      "preco": "R$ 47,00"
+    },
+    {
+      "id": "kids-ben-10",
+      "nome": "Ben 10",
+      "preco": "R$ 54,00"
+    },
+    {
+      "id": "kids-chapeuzinho-vermelho",
+      "nome": "Chapeuzinho Vermelho",
+      "preco": "R$ 47,00"
+    }
+  ],
+  "porcoes": [
+    {
+      "id": "porcoes-arroz-branco",
+      "nome": "Arroz Branco",
+      "preco": "R$ 28,00"
+    },
+    {
+      "id": "porcoes-arroz-com-alho",
+      "nome": "Arroz com Alho",
+      "preco": "R$ 31,00"
+    },
+    {
+      "id": "porcoes-pirao-de-peixe",
+      "nome": "Pirão de Peixe",
+      "preco": "R$ 28,00"
+    },
+    {
+      "id": "porcoes-porcao-de-feijao",
+      "nome": "Porção de Feijão",
+      "preco": "R$ 25,00"
+    },
+    {
+      "id": "porcoes-molho-de-camarao",
+      "nome": "Molho de Camarão",
+      "preco": "R$ 33,00"
+    }
+  ],
+  "vegetariano": [
+    {
+      "id": "vegetariano-moqueca-de-palmito",
+      "nome": "Moqueca de Palmito",
+      "preco": "R$ 182,00"
+    },
+    {
+      "id": "vegetariano-legumes-ao-4-queijos",
+      "nome": "Legumes ao 4 Queijos",
+      "preco": "R$ 152,00"
+    }
+  ],
+  "peixes": [
+    {
+      "id": "peixes-linguado-tropical",
+      "nome": "Linguado Tropical",
+      "preco": "R$ 237,00"
+    },
+    {
+      "id": "peixes-linguado-a-belle-meuniere",
+      "nome": "Linguado à Belle Meuniére",
+      "preco": "R$ 262,00"
+    },
+    {
+      "id": "peixes-linguado-ao-molho-de-camarao",
+      "nome": "Linguado ao Molho de Camarão",
+      "preco": "R$ 237,00"
+    },
+    {
+      "id": "peixes-anchova-na-chapa",
+      "nome": "Anchova na Chapa",
+      "preco": "R$ 182,00"
+    },
+    {
+      "id": "peixes-peixe-nicos",
+      "nome": "Peixe Nicos",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "peixes-salmao-ao-molho-de-maracuja",
+      "nome": "Salmão ao Molho de Maracujá",
+      "preco": "R$ 238,00"
+    },
+    {
+      "id": "peixes-salmao-ao-molho-de-camarao",
+      "nome": "Salmão ao Molho de Camarão",
+      "preco": "R$ 262,00"
+    },
+    {
+      "id": "peixes-polvo-a-provencal",
+      "nome": "Polvo à Provençal",
+      "preco": "R$ 358,00"
+    },
+    {
+      "id": "peixes-salmao-com-manteiga-e-alcaparras",
+      "nome": "Salmão com Manteiga e Alcaparras",
+      "preco": "R$ 262,00"
+    },
+    {
+      "id": "peixes-congrio-a-belle-meuniere",
+      "nome": "Côngrio à Belle Meuniére",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "peixes-congrio-a-portuguesa",
+      "nome": "Côngrio à Portuguesa",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "peixes-congrio-baden-baden",
+      "nome": "Côngrio Baden Baden",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "peixes-moqueca-de-frutos-do-mar",
+      "nome": "Moqueca de Frutos do Mar",
+      "preco": "R$ 292,00"
+    },
+    {
+      "id": "peixes-anchova-especial",
+      "nome": "Anchova Especial",
+      "preco": "R$ 193,00"
+    },
+    {
+      "id": "peixes-file-de-peixe-ao-molho-de-camarao",
+      "nome": "Filé de Peixe ao Molho de Camarão",
+      "preco": "R$ 196,00"
+    },
+    {
+      "id": "peixes-garoupa-a-belle-meuniere",
+      "nome": "Garoupa à Belle Meuniére",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "peixes-paella-valenciana",
+      "nome": "Paella Valenciana",
+      "preco": "R$ 262,00"
+    }
+  ],
+  "saladas": [
+    {
+      "id": "saladas-salada-mista",
+      "nome": "Salada Mista",
+      "preco": "R$ 64,00"
+    },
+    {
+      "id": "saladas-salada-tropical",
+      "nome": "Salada Tropical",
+      "preco": "R$ 58,00"
+    },
+    {
+      "id": "saladas-salada-palmito",
+      "nome": "Salada Palmito",
+      "preco": "R$ 76,00"
+    }
+  ],
+  "sobremesas": [
+    {
+      "id": "sobremesas-petit-gateau",
+      "nome": "Petit Gateau",
+      "preco": "R$ 42,00"
+    },
+    {
+      "id": "sobremesas-pudim",
+      "nome": "Pudim",
+      "preco": "R$ 28,00"
+    }
+  ],
+  "atualizado_em": "2026-12-01T18:46:50.931Z",
+  "camaroes": [
+    {
+      "id": "camaroes-camarao-a-nico-s",
+      "nome": "Camarão à Nico's",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "camaroes-camarao-grelhado-grande",
+      "nome": "Camarão Grelhado Grande",
+      "preco": "R$ 328,00"
+    },
+    {
+      "id": "camaroes-camarao-punta-del-este",
+      "nome": "Camarão Punta Del Este",
+      "preco": "R$ 289,00"
+    },
+    {
+      "id": "camaroes-strogonoff-de-camarao",
+      "nome": "Strogonoff de Camarão",
+      "preco": "R$ 292,00"
     }
   ],
   "petiscos": [
@@ -113,389 +496,6 @@
       "id": "petiscos-bandeja-praia-mariscal",
       "nome": "Bandeja Praia Mariscal",
       "preco": "R$ 199,00"
-    }
-  ],
-  "camaroes": [
-    {
-      "id": "camaroes-camarao-a-nico-s",
-      "nome": "Camarão à Nico's",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "camaroes-camarao-grelhado-grande",
-      "nome": "Camarão Grelhado Grande",
-      "preco": "R$ 328,00"
-    },
-    {
-      "id": "camaroes-camarao-punta-del-este",
-      "nome": "Camarão Punta Del Este",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "camaroes-strogonoff-de-camarao",
-      "nome": "Strogonoff de Camarão",
-      "preco": "R$ 292,00"
-    }
-  ],
-  "peixes": [
-    {
-      "id": "peixes-linguado-tropical",
-      "nome": "Linguado Tropical",
-      "preco": "R$ 237,00"
-    },
-    {
-      "id": "peixes-linguado-a-belle-meuniere",
-      "nome": "Linguado à Belle Meuniére",
-      "preco": "R$ 262,00"
-    },
-    {
-      "id": "peixes-linguado-ao-molho-de-camarao",
-      "nome": "Linguado ao Molho de Camarão",
-      "preco": "R$ 237,00"
-    },
-    {
-      "id": "peixes-anchova-na-chapa",
-      "nome": "Anchova na Chapa",
-      "preco": "R$ 182,00"
-    },
-    {
-      "id": "peixes-peixe-nicos",
-      "nome": "Peixe Nicos",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "peixes-salmao-ao-molho-de-maracuja",
-      "nome": "Salmão ao Molho de Maracujá",
-      "preco": "R$ 238,00"
-    },
-    {
-      "id": "peixes-salmao-ao-molho-de-camarao",
-      "nome": "Salmão ao Molho de Camarão",
-      "preco": "R$ 262,00"
-    },
-    {
-      "id": "peixes-polvo-a-provencal",
-      "nome": "Polvo à Provençal",
-      "preco": "R$ 358,00"
-    },
-    {
-      "id": "peixes-salmao-com-manteiga-e-alcaparras",
-      "nome": "Salmão com Manteiga e Alcaparras",
-      "preco": "R$ 262,00"
-    },
-    {
-      "id": "peixes-congrio-a-belle-meuniere",
-      "nome": "Côngrio à Belle Meuniére",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "peixes-congrio-a-portuguesa",
-      "nome": "Côngrio à Portuguesa",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "peixes-congrio-baden-baden",
-      "nome": "Côngrio Baden Baden",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "peixes-moqueca-de-frutos-do-mar",
-      "nome": "Moqueca de Frutos do Mar",
-      "preco": "R$ 292,00"
-    },
-    {
-      "id": "peixes-anchova-especial",
-      "nome": "Anchova Especial",
-      "preco": "R$ 193,00"
-    },
-    {
-      "id": "peixes-file-de-peixe-ao-molho-de-camarao",
-      "nome": "Filé de Peixe ao Molho de Camarão",
-      "preco": "R$ 196,00"
-    },
-    {
-      "id": "peixes-garoupa-a-belle-meuniere",
-      "nome": "Garoupa à Belle Meuniére",
-      "preco": "R$ 289,00"
-    },
-    {
-      "id": "peixes-paella-valenciana",
-      "nome": "Paella Valenciana",
-      "preco": "R$ 262,00"
-    }
-  ],
-  "carnes": [
-    {
-      "id": "carnes-file-mignon-ao-molho-madeira",
-      "nome": "Filé Mignon ao Molho Madeira",
-      "preco": "R$ 263,00"
-    },
-    {
-      "id": "carnes-file-mignon-a-parmeggiana",
-      "nome": "Filé Mignon à Parmeggiana",
-      "preco": "R$ 273,00"
-    },
-    {
-      "id": "carnes-picanha-do-chefe",
-      "nome": "Picanha do Chefe",
-      "preco": "R$ 284,00"
-    },
-    {
-      "id": "carnes-contra-file-acebolado",
-      "nome": "Contra Filé Acebolado",
-      "preco": "R$ 240,00"
-    },
-    {
-      "id": "carnes-file-mignon-a-milanesa",
-      "nome": "Filé Mignon à Milanesa",
-      "preco": "R$ 262,00"
-    }
-  ],
-  "frango": [
-    {
-      "id": "frango-saudade-de-casa",
-      "nome": "Saudade de Casa",
-      "preco": "R$ 87,00"
-    },
-    {
-      "id": "frango-frango-a-baden-baden",
-      "nome": "Frango à Baden Baden",
-      "preco": "R$ 141,00"
-    },
-    {
-      "id": "frango-frango-crocante",
-      "nome": "Frango Crocante",
-      "preco": "R$ 152,00"
-    },
-    {
-      "id": "frango-frango-a-parmeggiana",
-      "nome": "Frango à Parmeggiana",
-      "preco": "R$ 182,00"
-    },
-    {
-      "id": "frango-frango-grelhado",
-      "nome": "Frango Grelhado",
-      "preco": "R$ 141,00"
-    }
-  ],
-  "massas": [
-    {
-      "id": "massas-talharim-aos-frutos-do-mar",
-      "nome": "Talharim aos Frutos do Mar",
-      "preco": "R$ 218,00"
-    },
-    {
-      "id": "massas-talharim-ao-molho-alfredo",
-      "nome": "Talharim ao Molho Alfredo",
-      "preco": "R$ 148,00"
-    },
-    {
-      "id": "massas-risoto-de-frutos-do-mar",
-      "nome": "Risoto de Frutos do Mar",
-      "preco": "R$ 237,00"
-    },
-    {
-      "id": "massas-spaguetti-ao-funghi",
-      "nome": "Spaguetti ao Funghi",
-      "preco": "R$ 152,00"
-    },
-    {
-      "id": "massas-spaguetti-da-casa",
-      "nome": "Spaguetti da Casa",
-      "preco": "R$ 237,00"
-    }
-  ],
-  "vegetariano": [
-    {
-      "id": "vegetariano-moqueca-de-palmito",
-      "nome": "Moqueca de Palmito",
-      "preco": "R$ 182,00"
-    },
-    {
-      "id": "vegetariano-legumes-ao-4-queijos",
-      "nome": "Legumes ao 4 Queijos",
-      "preco": "R$ 152,00"
-    }
-  ],
-  "saladas": [
-    {
-      "id": "saladas-salada-mista",
-      "nome": "Salada Mista",
-      "preco": "R$ 64,00"
-    },
-    {
-      "id": "saladas-salada-tropical",
-      "nome": "Salada Tropical",
-      "preco": "R$ 58,00"
-    },
-    {
-      "id": "saladas-salada-palmito",
-      "nome": "Salada Palmito",
-      "preco": "R$ 76,00"
-    }
-  ],
-  "lanches": [
-    {
-      "id": "lanches-burguer-especial",
-      "nome": "Burguer Especial",
-      "preco": "R$ 65,00"
-    },
-    {
-      "id": "lanches-cheddar-burguer",
-      "nome": "Cheddar Burguer",
-      "preco": "R$ 60,00"
-    },
-    {
-      "id": "lanches-gales-burguer",
-      "nome": "Gales Burguer",
-      "preco": "R$ 63,00"
-    },
-    {
-      "id": "lanches-colizeu",
-      "nome": "Colizeu",
-      "preco": "R$ 75,00"
-    },
-    {
-      "id": "lanches-turbo",
-      "nome": "Turbo",
-      "preco": "R$ 65,00"
-    },
-    {
-      "id": "lanches-burguer-smash",
-      "nome": "Burguer Smash",
-      "preco": "R$ 60,00"
-    },
-    {
-      "id": "lanches-burguer-mariscal",
-      "nome": "Burguer Mariscal",
-      "preco": "R$ 75,00"
-    }
-  ],
-  "kids": [
-    {
-      "id": "kids-papa-leguas",
-      "nome": "Papa Léguas",
-      "preco": "R$ 47,00"
-    },
-    {
-      "id": "kids-ben-10",
-      "nome": "Ben 10",
-      "preco": "R$ 54,00"
-    },
-    {
-      "id": "kids-chapeuzinho-vermelho",
-      "nome": "Chapeuzinho Vermelho",
-      "preco": "R$ 47,00"
-    }
-  ],
-  "sobremesas": [
-    {
-      "id": "sobremesas-petit-gateau",
-      "nome": "Petit Gateau",
-      "preco": "R$ 42,00"
-    },
-    {
-      "id": "sobremesas-pudim",
-      "nome": "Pudim",
-      "preco": "R$ 28,00"
-    }
-  ],
-  "bebidas": [
-    {
-      "id": "bebidas-cervejas-600ml",
-      "nome": "Cervejas 600ml",
-      "preco": "a partir de R$ 23,00",
-      "i18n": "s.beb.cervejas.desc",
-      "detalhes_pt": "Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Heineken R$28 · Corona R$30",
-      "detalhes_en": "Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Heineken R$28 · Corona R$30",
-      "detalhes_es": "Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Heineken R$28 · Corona R$30"
-    },
-    {
-      "id": "bebidas-cerveja-artesanal",
-      "nome": "Cerveja Artesanal",
-      "preco": "R$ 38,00"
-    },
-    {
-      "id": "bebidas-long-necks-e-latas",
-      "nome": "Long Necks e Latas",
-      "preco": "a partir de R$ 12,00",
-      "i18n": "s.beb.longneck.desc",
-      "detalhes_pt": "Malzbier · Heineken · Heineken Zero · Corona long neck R$17 · Cerveja lata (Skol, Brahma) R$12",
-      "detalhes_en": "Malzbier · Heineken · Heineken Zero · Corona long neck R$17 · Canned beer (Skol, Brahma) R$12",
-      "detalhes_es": "Malzbier · Heineken · Heineken Zero · Corona long neck R$17 · Cerveza en lata (Skol, Brahma) R$12"
-    },
-    {
-      "id": "bebidas-refrigerantes-e-agua",
-      "nome": "Refrigerantes e Água",
-      "preco": "a partir de R$ 7,00",
-      "i18n": "s.beb.refri.desc",
-      "detalhes_pt": "Água com/sem gás R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tônica · Guaraná · Guaraná Zero R$12",
-      "detalhes_en": "Still/sparkling water R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tonic · Guaraná · Guaraná Zero R$12",
-      "detalhes_es": "Agua con/sin gas R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tónica · Guaraná · Guaraná Zero R$12"
-    },
-    {
-      "id": "bebidas-sucos-naturais",
-      "nome": "Sucos Naturais",
-      "preco": "R$ 16,00"
-    },
-    {
-      "id": "bebidas-caipirinhas",
-      "nome": "Caipirinhas",
-      "preco": "a partir de R$ 38,00",
-      "i18n": "s.beb.caipirinhas.desc",
-      "detalhes_pt": "Smirnoff · Steinhaeger · Bacardi · Cachaça · Vinho · Saquê R$38 · Absolut R$48",
-      "detalhes_en": "Smirnoff · Steinhaeger · Bacardi · Cachaça · Wine · Sake R$38 · Absolut R$48",
-      "detalhes_es": "Smirnoff · Steinhaeger · Bacardi · Cachaça · Vino · Sake R$38 · Absolut R$48"
-    },
-    {
-      "id": "bebidas-batidas",
-      "nome": "Batidas",
-      "preco": "a partir de R$ 45,00",
-      "i18n": "s.beb.batidas.desc",
-      "detalhes_pt": "Maracujá · Morango · Coco R$45 · Amarula R$50",
-      "detalhes_en": "Passion Fruit · Strawberry · Coconut R$45 · Amarula R$50",
-      "detalhes_es": "Maracuyá · Fresa · Coco R$45 · Amarula R$50"
-    },
-    {
-      "id": "bebidas-doses",
-      "nome": "Doses",
-      "preco": "a partir de R$ 28,00",
-      "i18n": "s.beb.doses.desc",
-      "detalhes_pt": "Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12 anos · Chivas 12 anos R$44 · Jack Daniel's R$48 · Gin Tônica R$45",
-      "detalhes_en": "Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12yr · Chivas 12yr R$44 · Jack Daniel's R$48 · Gin Tonic R$45",
-      "detalhes_es": "Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12 años · Chivas 12 años R$44 · Jack Daniel's R$48 · Gin Tónica R$45"
-    },
-    {
-      "id": "bebidas-carta-de-vinhos",
-      "nome": "Carta de Vinhos",
-      "preco": "Consulte o garçom"
-    }
-  ],
-  "porcoes": [
-    {
-      "id": "porcoes-arroz-branco",
-      "nome": "Arroz Branco",
-      "preco": "R$ 28,00"
-    },
-    {
-      "id": "porcoes-arroz-com-alho",
-      "nome": "Arroz com Alho",
-      "preco": "R$ 31,00"
-    },
-    {
-      "id": "porcoes-pirao-de-peixe",
-      "nome": "Pirão de Peixe",
-      "preco": "R$ 28,00"
-    },
-    {
-      "id": "porcoes-porcao-de-feijao",
-      "nome": "Porção de Feijão",
-      "preco": "R$ 25,00"
-    },
-    {
-      "id": "porcoes-molho-de-camarao",
-      "nome": "Molho de Camarão",
-      "preco": "R$ 33,00"
     }
   ]
 }
