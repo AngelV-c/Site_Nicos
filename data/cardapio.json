@@ -30,7 +30,7 @@
     {
       "id": "especiais-sequencia-de-camarao",
       "nome": "Sequência de Camarão",
-      "preco": "R$ 477,00"
+      "preco": "R$ 478,00"
     },
     {
       "id": "especiais-sete-delicias",
@@ -383,7 +383,7 @@
       "preco": "R$ 28,00"
     }
   ],
-  "atualizado_em": "2026-12-01T18:46:50.931Z",
+  "atualizado_em": "2026-12-01T18:48:17.557Z",
   "camaroes": [
     {
       "id": "camaroes-camarao-a-nico-s",
