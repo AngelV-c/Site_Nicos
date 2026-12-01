@@ -186,9 +186,41 @@ function handleSubmit(e) {
 
 
 /* ─────────────────────────────────────────
+   6. PREÇOS — carrega de data/prices.json
+───────────────────────────────────────── */
+async function loadPrices() {
+  try {
+    const res = await fetch('/data/prices.json?v=' + Date.now());
+    if (!res.ok) return;
+    const d = await res.json();
+
+    const map = {
+      'pizza-trad-pm':  d.trad_pm,  'pizza-trad-pg':  d.trad_pg,  'pizza-trad-pgg': d.trad_pgg,
+      'pizza-esp-pm':   d.esp_pm,   'pizza-esp-pg':   d.esp_pg,   'pizza-esp-pgg':  d.esp_pgg,
+      'pizza-doce-pm':  d.doce_pm,  'pizza-doce-pg':  d.doce_pg,  'pizza-doce-pgg': d.doce_pgg,
+    };
+    for (const [id, val] of Object.entries(map)) {
+      const el = document.getElementById(id);
+      if (el && val) el.textContent = 'R$ ' + val;
+    }
+
+    if (d.atualizado_em && d.atualizado_por) {
+      const el = document.getElementById('pizza-last-update');
+      if (el) {
+        const date = new Date(d.atualizado_em).toLocaleDateString('pt-BR');
+        el.textContent = '* Preços atualizados em ' + date + ' por ' + d.atualizado_por + '. Confirme os valores no estabelecimento.';
+      }
+    }
+  } catch (e) {
+    // mantém valores do HTML como fallback
+  }
+}
+
+
+/* ─────────────────────────────────────────
    INICIALIZAÇÃO
 ───────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-  // Carrega PT por padrão
   setLang('pt');
+  loadPrices();
 });

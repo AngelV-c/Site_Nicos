@@ -1,0 +1,73 @@
+backend:
+  name: git-gateway
+  branch: main
+
+locale: pt
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: precos
+    label: "Precos do Cardapio"
+    files:
+      - label: "Tabela de Precos das Pizzas"
+        name: pizzas
+        file: data/prices.json
+        format: json
+        fields:
+          - label: "Seu nome (quem esta atualizando)"
+            name: atualizado_por
+            widget: string
+            required: true
+            hint: "Ex: Maria, Joao, etc."
+          - label: "Data e hora da atualizacao"
+            name: atualizado_em
+            widget: datetime
+            required: true
+            default: ""
+          - label: "Tradicional PM 30cm (R$)"
+            name: trad_pm
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Tradicional PG 35cm (R$)"
+            name: trad_pg
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Tradicional PGG 40cm (R$)"
+            name: trad_pgg
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Especial PM 30cm (R$)"
+            name: esp_pm
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Especial PG 35cm (R$)"
+            name: esp_pg
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Especial PGG 40cm (R$)"
+            name: esp_pgg
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Doce PM 30cm (R$)"
+            name: doce_pm
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Doce PG 35cm (R$)"
+            name: doce_pg
+            widget: number
+            value_type: int
+            min: 1
+          - label: "Doce PGG 40cm (R$)"
+            name: doce_pgg
+            widget: number
+            value_type: int
+            min: 1
