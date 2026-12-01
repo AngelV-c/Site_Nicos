@@ -716,6 +716,15 @@ h1, h2, h3 {
   letter-spacing: 0.03em;
 }
 
+.price-disclaimer {
+  font-size: 0.65rem;
+  color: rgba(255,255,255,0.22);
+  letter-spacing: 0.02em;
+  font-style: italic;
+  margin-top: 0.6rem;
+  text-align: right;
+}
+
 /* Abas de categoria */
 .menu-tabs {
   display: flex;
