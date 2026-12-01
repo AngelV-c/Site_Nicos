@@ -482,6 +482,11 @@ async function undoCommit(c, btn) {
 }
 
 /* ── Inicialização ────────────────────────── */
+// Com DNS antigo em cache o navegador cai no GitHub Pages, que não tem o serviço de login
+fetch('/.netlify/identity/settings', { cache: 'no-store' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); })
+  .catch(() => { $('#dns-warning').hidden = false; });
+
 renderChips();
 $('#btn-login').addEventListener('click', () => netlifyIdentity.open('login'));
 $('#btn-logout').addEventListener('click', () => netlifyIdentity.logout());

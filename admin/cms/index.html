@@ -7,14 +7,6 @@
   <title>Editor de preços | Nico's</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="cms-config-url" type="text/yaml" href="/admin/cms/config.yml" />
-  <script>
-    // Se o DNS ainda aponta para o servidor antigo (sem login), usa o endereço do Netlify
-    if (!/\.netlify\.app$/.test(location.hostname) && location.hostname !== 'localhost') {
-      fetch('/.netlify/identity/settings', { cache: 'no-store' })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); })
-        .catch(function () { location.replace('https://site-nicos.netlify.app' + location.pathname + location.search + location.hash); });
-    }
-  </script>
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
   <script>
     if (window.netlifyIdentity) {
