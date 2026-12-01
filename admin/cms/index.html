@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Editor de preços | Nico's</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="cms-config-url" type="text/yaml" href="/admin/cms/config.yml" />
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      netlifyIdentity.setLocale('pt');
+      const hideBadge = () => { netlifyIdentity.store.modal.logo = false; };
+      netlifyIdentity.on('init', hideBadge);
+      netlifyIdentity.on('open', hideBadge);
+    }
+  </script>
+  <style>
+    .nicos-back {
+      position: fixed; left: 16px; bottom: 16px; z-index: 9999;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 10px 16px; border-radius: 999px;
+      background: #1c1611; color: #fdf9f3; text-decoration: none;
+      font: 500 13px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+      box-shadow: 0 6px 20px rgba(0,0,0,.18);
+    }
+    .nicos-back:hover { background: #bf5b2d; }
+  </style>
+</head>
+<body>
+  <a class="nicos-back" href="/admin/">&larr; Voltar ao painel</a>
+  <script src="https://unpkg.com/decap-cms@3.17.3/dist/decap-cms.js"></script>
+  <script src="/admin/cms/cms.js"></script>
+</body>
+</html>

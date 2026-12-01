@@ -1,0 +1,231 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: 'Atualizar {{collection}} "{{slug}}" por {{author-name}} ({{author-login}})'
+
+locale: pt
+logo_url: /favicon.svg
+site_url: https://www.nicosrestaurante.com
+display_url: https://www.nicosrestaurante.com
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: precos
+    label: "Preços do Cardápio"
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: "Pizzas (tabela por tamanho)"
+        name: pizzas
+        file: data/prices.json
+        format: json
+        fields:
+          - { label: "Atualizado por", name: atualizado_por, widget: hidden, required: false }
+          - { label: "Atualizado em", name: atualizado_em, widget: hidden, required: false }
+          - { label: "Tradicional · PM 30cm (R$)", name: trad_pm, widget: number, value_type: int, min: 1 }
+          - { label: "Tradicional · PG 35cm (R$)", name: trad_pg, widget: number, value_type: int, min: 1 }
+          - { label: "Tradicional · PGG 40cm (R$)", name: trad_pgg, widget: number, value_type: int, min: 1 }
+          - { label: "Especial · PM 30cm (R$)", name: esp_pm, widget: number, value_type: int, min: 1 }
+          - { label: "Especial · PG 35cm (R$)", name: esp_pg, widget: number, value_type: int, min: 1 }
+          - { label: "Especial · PGG 40cm (R$)", name: esp_pgg, widget: number, value_type: int, min: 1 }
+          - { label: "Doce · PM 30cm (R$)", name: doce_pm, widget: number, value_type: int, min: 1 }
+          - { label: "Doce · PG 35cm (R$)", name: doce_pg, widget: number, value_type: int, min: 1 }
+          - { label: "Doce · PGG 40cm (R$)", name: doce_pgg, widget: number, value_type: int, min: 1 }
+
+      - label: "Salão (pratos, porções e bebidas)"
+        name: salao
+        file: data/cardapio.json
+        format: json
+        fields:
+          - { label: "Atualizado por", name: atualizado_por, widget: hidden, required: false }
+          - { label: "Atualizado em", name: atualizado_em, widget: hidden, required: false }
+          - label: "Especiais"
+            name: especiais
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Petiscos"
+            name: petiscos
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Camarões"
+            name: camaroes
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Peixes"
+            name: peixes
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Carnes"
+            name: carnes
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Frango"
+            name: frango
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Massas"
+            name: massas
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Vegetariano"
+            name: vegetariano
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Saladas"
+            name: saladas
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Lanches"
+            name: lanches
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Kids"
+            name: kids
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Sobremesas"
+            name: sobremesas
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+          - label: "Bebidas"
+            name: bebidas
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }
+              - { label: i18n, name: i18n, widget: hidden, required: false }
+              - { label: "Detalhes com preços (PT)", name: detalhes_pt, widget: text, required: false, hint: "Só para bebidas com vários itens. Ex: Spaten R$23 · Brahma R$23" }
+              - { label: "Detalhes com preços (EN)", name: detalhes_en, widget: text, required: false, hint: "Se ficar vazio, usa o texto em PT" }
+              - { label: "Detalhes com preços (ES)", name: detalhes_es, widget: text, required: false, hint: "Se ficar vazio, usa o texto em PT" }
+          - label: "Porções"
+            name: porcoes
+            widget: list
+            collapsed: true
+            minimize_collapsed: true
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: "{{fields.nome}}: {{fields.preco}}"
+            fields:
+              - { label: id, name: id, widget: hidden }
+              - { label: "Nome do prato", name: nome, widget: string, hint: "Aparece assim no site" }
+              - { label: "Preço", name: preco, widget: string, hint: "Formato: R$ 123,00. Também aceita \"a partir de R$ 23,00\" ou \"Consulte o garçom\"", pattern: ['^(a partir de )?R\$ \d{1,3}(\.\d{3})*,\d{2}$|^Consulte o garçom$', "Use o formato R$ 123,00"] }

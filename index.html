@@ -549,7 +549,7 @@
         <h3 class="menu-bloco-titulo">Salão</h3>
         <div class="pizza-info-strip">
           <p class="pis-note">Pratos para duas pessoas &nbsp;·&nbsp; Taxa de serviço 10% &nbsp;·&nbsp; Meio prato 70% do valor &nbsp;·&nbsp; Petiscos: não servimos meia porção</p>
-          <p class="price-disclaimer">* Preços sujeitos a alterações sazonais. Confirme os valores atualizados no estabelecimento.</p>
+          <p class="price-disclaimer" id="salao-last-update">* Preços sujeitos a alterações sazonais. Confirme os valores atualizados no estabelecimento.</p>
         </div>
       </div>
 
@@ -592,7 +592,7 @@
       <div class="menu-grid" id="menuGridSalao">
 
         <!-- ── ESPECIAIS ── -->
-        <div class="menu-card" data-category="especiais">
+        <div class="menu-card" data-category="especiais" data-price-id="especiais-sequencia-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Sequência de Camarão</div>
             <p class="menu-card-desc" data-i18n="s.esp.sequencia.desc">Camarão ao bafo, camarão grelhado, camarão ao alho e óleo, camarão soltinho, risoto de camarão, fritas, bolinho de camarão e pirão de peixe</p>
@@ -603,7 +603,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="especiais">
+        <div class="menu-card" data-category="especiais" data-price-id="especiais-sete-delicias">
           <div class="menu-card-body">
             <div class="menu-card-name">Sete Delícias</div>
             <p class="menu-card-desc" data-i18n="s.esp.setedelicias.desc">Lula a dorê, camarão soltinho, isca de peixe, bolinho de bacalhau, bolinho de siri, bolinho de camarão, bolinho de peixe e fritas</p>
@@ -614,7 +614,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="especiais">
+        <div class="menu-card" data-category="especiais" data-price-id="especiais-delicias-da-praia">
           <div class="menu-card-body">
             <div class="menu-card-name">Delícias da Praia</div>
             <p class="menu-card-desc" data-i18n="s.esp.deliciaspraia.desc">Lula a dorê, isca de peixe, camarão soltinho, isca de frango, isca de mignon e batata frita</p>
@@ -625,7 +625,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="especiais">
+        <div class="menu-card" data-category="especiais" data-price-id="especiais-lagosta-nicos">
           <div class="menu-card-body">
             <div class="menu-card-name">Lagosta Nicos</div>
             <p class="menu-card-desc" data-i18n="s.esp.lagosta.desc">Lagosta grelhada, camarão grelhado, côngrio grelhado, arroz branco, arroz a grega, batata soutê e pirão de peixe</p>
@@ -637,7 +637,7 @@
         </div>
 
         <!-- ── PETISCOS ── -->
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-bolinho-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Bolinho de Camarão</div>
             <p class="menu-card-desc" data-i18n="s.pet.bolinhocaramao.desc">6 unidades</p>
@@ -648,7 +648,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-bolinho-de-siri">
           <div class="menu-card-body">
             <div class="menu-card-name">Bolinho de Siri</div>
             <p class="menu-card-desc" data-i18n="s.pet.bolinhosiri.desc">6 unidades</p>
@@ -659,7 +659,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-camarao-ao-alho-e-oleo-ou-bafo-medio">
           <div class="menu-card-body">
             <div class="menu-card-name">Camarão ao alho e óleo ou bafo (médio)</div>
             <p class="menu-card-desc"></p>
@@ -670,7 +670,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-camarao-ao-alho-e-oleo-ou-bafo-grande">
           <div class="menu-card-body">
             <div class="menu-card-name">Camarão ao alho e óleo ou bafo (grande)</div>
             <p class="menu-card-desc"></p>
@@ -681,7 +681,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-camarao-soltinho">
           <div class="menu-card-body">
             <div class="menu-card-name">Camarão Soltinho</div>
             <p class="menu-card-desc"></p>
@@ -692,7 +692,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-bandeja-mista">
           <div class="menu-card-body">
             <div class="menu-card-name">Bandeja Mista</div>
             <p class="menu-card-desc" data-i18n="s.pet.bandejamista.desc">Polenta frita, isca de frango, contra-filé e fritas</p>
@@ -703,7 +703,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-isca-de-peixe">
           <div class="menu-card-body">
             <div class="menu-card-name">Isca de Peixe</div>
             <p class="menu-card-desc"></p>
@@ -714,7 +714,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-lula-a-dore">
           <div class="menu-card-body">
             <div class="menu-card-name">Lula à Dorê</div>
             <p class="menu-card-desc"></p>
@@ -725,7 +725,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-batata-frita">
           <div class="menu-card-body">
             <div class="menu-card-name">Batata Frita</div>
             <p class="menu-card-desc"></p>
@@ -736,7 +736,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-batata-frita-com-bacon">
           <div class="menu-card-body">
             <div class="menu-card-name">Batata Frita com Bacon</div>
             <p class="menu-card-desc"></p>
@@ -747,7 +747,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-polenta-frita">
           <div class="menu-card-body">
             <div class="menu-card-name">Polenta Frita</div>
             <p class="menu-card-desc"></p>
@@ -758,7 +758,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-bolinho-de-bacalhau">
           <div class="menu-card-body">
             <div class="menu-card-name">Bolinho de Bacalhau</div>
             <p class="menu-card-desc" data-i18n="s.pet.bolinhobacalhau.desc">6 unidades</p>
@@ -769,7 +769,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-bolinho-de-peixe">
           <div class="menu-card-body">
             <div class="menu-card-name">Bolinho de Peixe</div>
             <p class="menu-card-desc" data-i18n="s.pet.bolinhopeixe.desc">6 unidades</p>
@@ -780,7 +780,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-marisco-a-vinagrete">
           <div class="menu-card-body">
             <div class="menu-card-name">Marisco à Vinagrete</div>
             <p class="menu-card-desc"></p>
@@ -791,7 +791,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-ostra-gratinada">
           <div class="menu-card-body">
             <div class="menu-card-name">Ostra Gratinada</div>
             <p class="menu-card-desc" data-i18n="s.pet.ostra.desc">12 unidades</p>
@@ -802,7 +802,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-isca-de-frango-a-milanesa">
           <div class="menu-card-body">
             <div class="menu-card-name">Isca de Frango à Milanesa</div>
             <p class="menu-card-desc"></p>
@@ -813,7 +813,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-isca-de-tilapia">
           <div class="menu-card-body">
             <div class="menu-card-name">Isca de Tilapia</div>
             <p class="menu-card-desc"></p>
@@ -824,7 +824,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="petiscos">
+        <div class="menu-card" data-category="petiscos" data-price-id="petiscos-bandeja-praia-mariscal">
           <div class="menu-card-body">
             <div class="menu-card-name">Bandeja Praia Mariscal</div>
             <p class="menu-card-desc" data-i18n="s.pet.bandejamariscal.desc">Isca de peixe, camarão soltinho e fritas</p>
@@ -836,7 +836,7 @@
         </div>
 
         <!-- ── CAMARÕES ── -->
-        <div class="menu-card" data-category="camaroes">
+        <div class="menu-card" data-category="camaroes" data-price-id="camaroes-camarao-a-nico-s">
           <div class="menu-card-body">
             <div class="menu-card-name">Camarão à Nico's</div>
             <p class="menu-card-desc" data-i18n="s.cam.nicos.desc">Camarão e linguado à milanesa, arroz à grega, batata frita, pirão de peixe e bananas à milanesa</p>
@@ -847,7 +847,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="camaroes">
+        <div class="menu-card" data-category="camaroes" data-price-id="camaroes-camarao-grelhado-grande">
           <div class="menu-card-body">
             <div class="menu-card-name">Camarão Grelhado Grande</div>
             <p class="menu-card-desc" data-i18n="s.cam.grelhado.desc">Camarão grelhado, molho de camarão, arroz branco, salada mista, batata soutê e pirão de peixe</p>
@@ -858,7 +858,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="camaroes">
+        <div class="menu-card" data-category="camaroes" data-price-id="camaroes-camarao-punta-del-este">
           <div class="menu-card-body">
             <div class="menu-card-name">Camarão Punta Del Este</div>
             <p class="menu-card-desc" data-i18n="s.cam.puntadeleste.desc">Camarões flambados com molho branco, azeitona, champignon, presunto, arroz branco, batata soutê e pirão de peixe</p>
@@ -869,7 +869,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="camaroes">
+        <div class="menu-card" data-category="camaroes" data-price-id="camaroes-strogonoff-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Strogonoff de Camarão</div>
             <p class="menu-card-desc" data-i18n="s.cam.strogonoff.desc">Camarões puxados na manteiga com creme de leite, ketchup, mostarda, champignon, arroz branco, batata frita e pirão de peixe</p>
@@ -881,7 +881,7 @@
         </div>
 
         <!-- ── PEIXES ── -->
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-linguado-tropical">
           <div class="menu-card-body">
             <div class="menu-card-name">Linguado Tropical</div>
             <p class="menu-card-desc" data-i18n="s.pei.linguadotropical.desc">Linguado grelhado, molho com camarões, alcaparras, abacaxi e maçã ao creme de leite. Arroz branco, batata soutê e pirão de peixe</p>
@@ -892,7 +892,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-linguado-a-belle-meuniere">
           <div class="menu-card-body">
             <div class="menu-card-name">Linguado à Belle Meuniére</div>
             <p class="menu-card-desc" data-i18n="s.pei.linguadobelle.desc">Linguado grelhado, molho com camarões na manteiga, champignon, alcaparras e palmito. Arroz branco, batata soutê e pirão de peixe</p>
@@ -903,7 +903,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-linguado-ao-molho-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Linguado ao Molho de Camarão</div>
             <p class="menu-card-desc" data-i18n="s.pei.linguadomolho.desc">Linguado grelhado, molho de camarão, arroz branco, batata frita e pirão de peixe</p>
@@ -914,7 +914,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-anchova-na-chapa">
           <div class="menu-card-body">
             <div class="menu-card-name">Anchova na Chapa</div>
             <p class="menu-card-desc" data-i18n="s.pei.anchovachapa.desc">Anchova grelhada, arroz branco, batata soutê e pirão de peixe</p>
@@ -925,7 +925,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-peixe-nicos">
           <div class="menu-card-body">
             <div class="menu-card-name">Peixe Nicos</div>
             <p class="menu-card-desc" data-i18n="s.pei.peixenicos.desc">Linguado a dorê com recheio de molho de camarão e palmito, gratinado com molho branco e catupiry, arroz branco, batata soutê e pirão de peixe</p>
@@ -936,7 +936,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-salmao-ao-molho-de-maracuja">
           <div class="menu-card-body">
             <div class="menu-card-name">Salmão ao Molho de Maracujá</div>
             <p class="menu-card-desc" data-i18n="s.pei.salmamaracuja.desc">Salmão grelhado, molho com maracujá, arroz branco, batata soutê e pirão de peixe</p>
@@ -947,7 +947,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-salmao-ao-molho-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Salmão ao Molho de Camarão</div>
             <p class="menu-card-desc" data-i18n="s.pei.salmaocamarao.desc">Salmão grelhado, molho de camarão, arroz branco, batata frita e pirão de peixe</p>
@@ -958,7 +958,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-polvo-a-provencal">
           <div class="menu-card-body">
             <div class="menu-card-name">Polvo à Provençal</div>
             <p class="menu-card-desc" data-i18n="s.pei.polvo.desc">Polvo no azeite de oliva com lula, camarão e mariscos puxados no shoyu, arroz branco, batata soutê e pirão de peixe</p>
@@ -969,7 +969,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-salmao-com-manteiga-e-alcaparras">
           <div class="menu-card-body">
             <div class="menu-card-name">Salmão com Manteiga e Alcaparras</div>
             <p class="menu-card-desc" data-i18n="s.pei.salmaoalcaparras.desc">Salmão grelhado, alcaparras puxadas na manteiga, arroz branco, batata soutê e pirão de peixe</p>
@@ -980,7 +980,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-congrio-a-belle-meuniere">
           <div class="menu-card-body">
             <div class="menu-card-name">Côngrio à Belle Meuniére</div>
             <p class="menu-card-desc" data-i18n="s.pei.congriobelle.desc">Côngrio grelhado, molho com camarão na manteiga, champignon, alcaparras e palmito, arroz branco, batata soutê e pirão de peixe</p>
@@ -991,7 +991,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-congrio-a-portuguesa">
           <div class="menu-card-body">
             <div class="menu-card-name">Côngrio à Portuguesa</div>
             <p class="menu-card-desc" data-i18n="s.pei.congrioport.desc">Côngrio grelhado, molho com cebola, pimentões, azeitona, batata, tomate e ovo ao azeite de oliva, arroz branco e pirão de peixe</p>
@@ -1002,7 +1002,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-congrio-baden-baden">
           <div class="menu-card-body">
             <div class="menu-card-name">Côngrio Baden Baden</div>
             <p class="menu-card-desc" data-i18n="s.pei.congriobaden.desc">Côngrio grelhado, molho branco com bacon e temperos especiais, arroz branco, batata soutê e pirão de peixe</p>
@@ -1013,7 +1013,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-moqueca-de-frutos-do-mar">
           <div class="menu-card-body">
             <div class="menu-card-name">Moqueca de Frutos do Mar</div>
             <p class="menu-card-desc" data-i18n="s.pei.moqueca.desc">Camarão, peixe, lula e marisco ao azeite de oliva com leite de coco, dendê e pimentão, arroz branco, purê de batata e pirão de peixe</p>
@@ -1024,7 +1024,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-anchova-especial">
           <div class="menu-card-body">
             <div class="menu-card-name">Anchova Especial</div>
             <p class="menu-card-desc" data-i18n="s.pei.anchovaesp.desc">Anchova grelhada, camarões na manteiga, champignon, alcaparras e palmito, arroz branco, legumes soutê e pirão de peixe</p>
@@ -1035,7 +1035,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-file-de-peixe-ao-molho-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Filé de Peixe ao Molho de Camarão</div>
             <p class="menu-card-desc" data-i18n="s.pei.filepeixe.desc">Peixe à milanesa, molho de camarão, arroz branco, batata frita e pirão de peixe</p>
@@ -1046,7 +1046,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-garoupa-a-belle-meuniere">
           <div class="menu-card-body">
             <div class="menu-card-name">Garoupa à Belle Meuniére</div>
             <p class="menu-card-desc" data-i18n="s.pei.garoupa.desc">Garoupa grelhada, camarões na manteiga, champignon, alcaparras e palmito, arroz branco, batata soutê e pirão de peixe</p>
@@ -1057,7 +1057,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="peixes">
+        <div class="menu-card" data-category="peixes" data-price-id="peixes-paella-valenciana">
           <div class="menu-card-body">
             <div class="menu-card-name">Paella Valenciana</div>
             <p class="menu-card-desc" data-i18n="s.pei.paella.desc">Peixe, camarão, lula, marisco, pimentões e ervilha. Com arroz e pirão de peixe</p>
@@ -1069,7 +1069,7 @@
         </div>
 
         <!-- ── CARNES ── -->
-        <div class="menu-card" data-category="carnes">
+        <div class="menu-card" data-category="carnes" data-price-id="carnes-file-mignon-ao-molho-madeira">
           <div class="menu-card-body">
             <div class="menu-card-name">Filé Mignon ao Molho Madeira</div>
             <p class="menu-card-desc" data-i18n="s.car.filemadeira.desc">Mignon grelhado, molho madeira com champignon e ervilhas, arroz branco e purê de batata</p>
@@ -1080,7 +1080,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="carnes">
+        <div class="menu-card" data-category="carnes" data-price-id="carnes-file-mignon-a-parmeggiana">
           <div class="menu-card-body">
             <div class="menu-card-name">Filé Mignon à Parmeggiana</div>
             <p class="menu-card-desc" data-i18n="s.car.fileparm.desc">Mignon recheado com queijo e presunto, gratinado ao molho sugo, arroz branco e batata frita</p>
@@ -1091,7 +1091,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="carnes">
+        <div class="menu-card" data-category="carnes" data-price-id="carnes-picanha-do-chefe">
           <div class="menu-card-body">
             <div class="menu-card-name">Picanha do Chefe</div>
             <p class="menu-card-desc" data-i18n="s.car.picanha.desc">Picanha grelhada com cebola, arroz com alho, feijão, polenta frita, farofa e banana milanesa</p>
@@ -1102,7 +1102,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="carnes">
+        <div class="menu-card" data-category="carnes" data-price-id="carnes-contra-file-acebolado">
           <div class="menu-card-body">
             <div class="menu-card-name">Contra Filé Acebolado</div>
             <p class="menu-card-desc" data-i18n="s.car.contrafile.desc">Contra filé grelhado com cebola, arroz branco, feijão, batata frita e farofa</p>
@@ -1113,7 +1113,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="carnes">
+        <div class="menu-card" data-category="carnes" data-price-id="carnes-file-mignon-a-milanesa">
           <div class="menu-card-body">
             <div class="menu-card-name">Filé Mignon à Milanesa</div>
             <p class="menu-card-desc" data-i18n="s.car.filemilanesa.desc">Filé mignon milanesa, arroz branco e batata frita</p>
@@ -1125,7 +1125,7 @@
         </div>
 
         <!-- ── FRANGO ── -->
-        <div class="menu-card" data-category="frango">
+        <div class="menu-card" data-category="frango" data-price-id="frango-saudade-de-casa">
           <div class="menu-card-body">
             <div class="menu-card-name">Saudade de Casa</div>
             <p class="menu-card-desc" data-i18n="s.fra.saudade.desc">Frango ou carne grelhada, arroz branco, feijão, batata frita e ovo frito</p>
@@ -1136,7 +1136,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="frango">
+        <div class="menu-card" data-category="frango" data-price-id="frango-frango-a-baden-baden">
           <div class="menu-card-body">
             <div class="menu-card-name">Frango à Baden Baden</div>
             <p class="menu-card-desc" data-i18n="s.fra.frangobaden.desc">Frango grelhado, molho branco com bacon, arroz branco e batata soutê</p>
@@ -1147,7 +1147,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="frango">
+        <div class="menu-card" data-category="frango" data-price-id="frango-frango-crocante">
           <div class="menu-card-body">
             <div class="menu-card-name">Frango Crocante</div>
             <p class="menu-card-desc" data-i18n="s.fra.frangocrocante.desc">Frango empanado na farinha de panko, arroz branco, batata frita e banana milanesa</p>
@@ -1158,7 +1158,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="frango">
+        <div class="menu-card" data-category="frango" data-price-id="frango-frango-a-parmeggiana">
           <div class="menu-card-body">
             <div class="menu-card-name">Frango à Parmeggiana</div>
             <p class="menu-card-desc" data-i18n="s.fra.frangoparm.desc">Frango recheado com queijo e presunto, gratinado com molho sugo, arroz branco e batata frita</p>
@@ -1169,7 +1169,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="frango">
+        <div class="menu-card" data-category="frango" data-price-id="frango-frango-grelhado">
           <div class="menu-card-body">
             <div class="menu-card-name">Frango Grelhado</div>
             <p class="menu-card-desc" data-i18n="s.fra.frangogrel.desc">Frango grelhado, milho puxado na manteiga, arroz branco e batata frita</p>
@@ -1181,7 +1181,7 @@
         </div>
 
         <!-- ── MASSAS ── -->
-        <div class="menu-card" data-category="massas">
+        <div class="menu-card" data-category="massas" data-price-id="massas-talharim-aos-frutos-do-mar">
           <div class="menu-card-body">
             <div class="menu-card-name">Talharim aos Frutos do Mar</div>
             <p class="menu-card-desc" data-i18n="s.mas.talharimfrutos.desc">Camarão, lula e marisco puxados em tempero com molho branco</p>
@@ -1192,7 +1192,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="massas">
+        <div class="menu-card" data-category="massas" data-price-id="massas-talharim-ao-molho-alfredo">
           <div class="menu-card-body">
             <div class="menu-card-name">Talharim ao Molho Alfredo</div>
             <p class="menu-card-desc" data-i18n="s.mas.talharimalfredo.desc">Creme de leite na manteiga com queijo parmesão</p>
@@ -1203,7 +1203,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="massas">
+        <div class="menu-card" data-category="massas" data-price-id="massas-risoto-de-frutos-do-mar">
           <div class="menu-card-body">
             <div class="menu-card-name">Risoto de Frutos do Mar</div>
             <p class="menu-card-desc" data-i18n="s.mas.risoto.desc">Camarão, peixe, lula e marisco puxados ao leite de coco com molho sugo</p>
@@ -1214,7 +1214,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="massas">
+        <div class="menu-card" data-category="massas" data-price-id="massas-spaguetti-ao-funghi">
           <div class="menu-card-body">
             <div class="menu-card-name">Spaguetti ao Funghi</div>
             <p class="menu-card-desc" data-i18n="s.mas.spagfunghi.desc">Tiras de mignon ao molho branco e funghi</p>
@@ -1225,7 +1225,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="massas">
+        <div class="menu-card" data-category="massas" data-price-id="massas-spaguetti-da-casa">
           <div class="menu-card-body">
             <div class="menu-card-name">Spaguetti da Casa</div>
             <p class="menu-card-desc" data-i18n="s.mas.spagcasa.desc">Salmão cozido ao molho de tomate e leite de coco</p>
@@ -1237,7 +1237,7 @@
         </div>
 
         <!-- ── VEGETARIANO ── -->
-        <div class="menu-card" data-category="vegetariano">
+        <div class="menu-card" data-category="vegetariano" data-price-id="vegetariano-moqueca-de-palmito">
           <div class="menu-card-body">
             <div class="menu-card-name">Moqueca de Palmito</div>
             <p class="menu-card-desc" data-i18n="s.veg.moquecapalmito.desc">Palmito puxado no azeite de oliva e leite de coco, dendê e pimentão, arroz branco, purê de batata e farofa</p>
@@ -1248,7 +1248,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="vegetariano">
+        <div class="menu-card" data-category="vegetariano" data-price-id="vegetariano-legumes-ao-4-queijos">
           <div class="menu-card-body">
             <div class="menu-card-name">Legumes ao 4 Queijos</div>
             <p class="menu-card-desc" data-i18n="s.veg.legumes4q.desc">Parmesão, provolone, mussarela e gorgonzola com molho branco, brócolis, cenoura, ervilha, milho verde, palmito e champignon</p>
@@ -1260,7 +1260,7 @@
         </div>
 
         <!-- ── SALADAS ── -->
-        <div class="menu-card" data-category="saladas">
+        <div class="menu-card" data-category="saladas" data-price-id="saladas-salada-mista">
           <div class="menu-card-body">
             <div class="menu-card-name">Salada Mista</div>
             <p class="menu-card-desc"></p>
@@ -1271,7 +1271,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="saladas">
+        <div class="menu-card" data-category="saladas" data-price-id="saladas-salada-tropical">
           <div class="menu-card-body">
             <div class="menu-card-name">Salada Tropical</div>
             <p class="menu-card-desc"></p>
@@ -1282,7 +1282,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="saladas">
+        <div class="menu-card" data-category="saladas" data-price-id="saladas-salada-palmito">
           <div class="menu-card-body">
             <div class="menu-card-name">Salada Palmito</div>
             <p class="menu-card-desc"></p>
@@ -1294,7 +1294,7 @@
         </div>
 
         <!-- ── LANCHES ── -->
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-burguer-especial">
           <div class="menu-card-body">
             <div class="menu-card-name">Burguer Especial</div>
             <p class="menu-card-desc" data-i18n="s.lan.burguresp.desc">Hambúrguer, calabresa, ovo, presunto, cheddar, tomate, alface, cebola roxa e molho especial</p>
@@ -1305,7 +1305,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-cheddar-burguer">
           <div class="menu-card-body">
             <div class="menu-card-name">Cheddar Burguer</div>
             <p class="menu-card-desc" data-i18n="s.lan.cheddar.desc">Hambúrguer, presunto e cheddar. Acompanha fritas</p>
@@ -1316,7 +1316,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-gales-burguer">
           <div class="menu-card-body">
             <div class="menu-card-name">Gales Burguer</div>
             <p class="menu-card-desc" data-i18n="s.lan.gales.desc">Frango grelhado, presunto, queijo, alface, tomate e cebola roxa</p>
@@ -1327,7 +1327,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-colizeu">
           <div class="menu-card-body">
             <div class="menu-card-name">Colizeu</div>
             <p class="menu-card-desc" data-i18n="s.lan.colizeu.desc">Mignon grelhado, presunto, queijo, alface, tomate e molho barbecue</p>
@@ -1338,7 +1338,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-turbo">
           <div class="menu-card-body">
             <div class="menu-card-name">Turbo</div>
             <p class="menu-card-desc" data-i18n="s.lan.turbo.desc">Hambúrguer, ovo, alface, tomate, cebola roxa e molho especial</p>
@@ -1349,7 +1349,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-burguer-smash">
           <div class="menu-card-body">
             <div class="menu-card-name">Burguer Smash</div>
             <p class="menu-card-desc" data-i18n="s.lan.smash.desc">Hambúrguer, presunto, queijo e bacon. Acompanha fritas</p>
@@ -1360,7 +1360,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="lanches">
+        <div class="menu-card" data-category="lanches" data-price-id="lanches-burguer-mariscal">
           <div class="menu-card-body">
             <div class="menu-card-name">Burguer Mariscal</div>
             <p class="menu-card-desc" data-i18n="s.lan.mariscal.desc">Mignon milanesa, presunto, queijo, tomate, alface, cebola caramelizada e molho especial</p>
@@ -1372,7 +1372,7 @@
         </div>
 
         <!-- ── KIDS ── -->
-        <div class="menu-card" data-category="kids">
+        <div class="menu-card" data-category="kids" data-price-id="kids-papa-leguas">
           <div class="menu-card-body">
             <div class="menu-card-name">Papa Léguas</div>
             <p class="menu-card-desc" data-i18n="s.kid.papaleguas.desc">Filé de frango grelhado, arroz e purê de batata</p>
@@ -1383,7 +1383,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="kids">
+        <div class="menu-card" data-category="kids" data-price-id="kids-ben-10">
           <div class="menu-card-body">
             <div class="menu-card-name">Ben 10</div>
             <p class="menu-card-desc" data-i18n="s.kid.ben10.desc">Filé mignon grelhado, arroz branco e batata frita</p>
@@ -1394,7 +1394,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="kids">
+        <div class="menu-card" data-category="kids" data-price-id="kids-chapeuzinho-vermelho">
           <div class="menu-card-body">
             <div class="menu-card-name">Chapeuzinho Vermelho</div>
             <p class="menu-card-desc" data-i18n="s.kid.chapeuzinho.desc">Espaguete ao molho sugo</p>
@@ -1406,7 +1406,7 @@
         </div>
 
         <!-- ── SOBREMESAS ── -->
-        <div class="menu-card" data-category="sobremesas">
+        <div class="menu-card" data-category="sobremesas" data-price-id="sobremesas-petit-gateau">
           <div class="menu-card-body">
             <div class="menu-card-name">Petit Gateau</div>
             <p class="menu-card-desc"></p>
@@ -1417,7 +1417,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="sobremesas">
+        <div class="menu-card" data-category="sobremesas" data-price-id="sobremesas-pudim">
           <div class="menu-card-body">
             <div class="menu-card-name">Pudim</div>
             <p class="menu-card-desc"></p>
@@ -1429,7 +1429,7 @@
         </div>
 
         <!-- ── BEBIDAS ── -->
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-cervejas-600ml">
           <div class="menu-card-body">
             <div class="menu-card-name">Cervejas 600ml</div>
             <p class="menu-card-desc" data-i18n="s.beb.cervejas.desc">Spaten R$23 · Brahma R$23 · Skol R$23 · Original R$27 · Corona R$30</p>
@@ -1440,7 +1440,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-cerveja-artesanal">
           <div class="menu-card-body">
             <div class="menu-card-name">Cerveja Artesanal</div>
             <p class="menu-card-desc" data-i18n="s.beb.artesanal.desc">Saint Bier Pilsen · Saint Bier in Natura</p>
@@ -1451,7 +1451,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-long-necks-e-latas">
           <div class="menu-card-body">
             <div class="menu-card-name">Long Necks e Latas</div>
             <p class="menu-card-desc" data-i18n="s.beb.longneck.desc">Malzbier long neck R$17 · Corona long neck R$17 · Cerveja lata R$12</p>
@@ -1462,7 +1462,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-refrigerantes-e-agua">
           <div class="menu-card-body">
             <div class="menu-card-name">Refrigerantes e Água</div>
             <p class="menu-card-desc" data-i18n="s.beb.refri.desc">Água com/sem gás R$7 · H2O R$12 · Coca-Cola · Coca Zero · Sprite · Fanta · Tônica · Guaraná · Guaraná Zero R$12</p>
@@ -1473,7 +1473,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-sucos-naturais">
           <div class="menu-card-body">
             <div class="menu-card-name">Sucos Naturais</div>
             <p class="menu-card-desc" data-i18n="s.beb.sucos.desc">Laranja · Abacaxi · Manga · Uva · Maracujá · Morango · Acerola · Acerola com Laranja · Limão · Abacaxi com Hortelã · Frutas Vermelhas · Limonada Suíça</p>
@@ -1484,7 +1484,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-caipirinhas">
           <div class="menu-card-body">
             <div class="menu-card-name">Caipirinhas</div>
             <p class="menu-card-desc" data-i18n="s.beb.caipirinhas.desc">Smirnoff · Steinhaeger · Bacardi · Cachaça · Vinho · Saquê R$38 · Absolut R$48</p>
@@ -1495,7 +1495,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-batidas">
           <div class="menu-card-body">
             <div class="menu-card-name">Batidas</div>
             <p class="menu-card-desc" data-i18n="s.beb.batidas.desc">Maracujá · Morango · Coco R$45 · Amarula R$50</p>
@@ -1506,7 +1506,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-doses">
           <div class="menu-card-body">
             <div class="menu-card-name">Doses</div>
             <p class="menu-card-desc" data-i18n="s.beb.doses.desc">Vodka · Bacardi · Steinhaeger · Campari R$28 · Red Label R$38 · Black Label 12 anos · Chivas 12 anos R$44 · Jack Daniel's R$48 · Gin Tônica R$45</p>
@@ -1517,7 +1517,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="bebidas">
+        <div class="menu-card" data-category="bebidas" data-price-id="bebidas-carta-de-vinhos">
           <div class="menu-card-body">
             <div class="menu-card-name">Carta de Vinhos</div>
             <p class="menu-card-desc" data-i18n="s.beb.vinhos.desc">Seleção de vinhos nacionais e importados</p>
@@ -1529,7 +1529,7 @@
         </div>
 
         <!-- ── PORÇÕES ── -->
-        <div class="menu-card" data-category="porcoes">
+        <div class="menu-card" data-category="porcoes" data-price-id="porcoes-arroz-branco">
           <div class="menu-card-body">
             <div class="menu-card-name">Arroz Branco</div>
             <p class="menu-card-desc"></p>
@@ -1540,7 +1540,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="porcoes">
+        <div class="menu-card" data-category="porcoes" data-price-id="porcoes-arroz-com-alho">
           <div class="menu-card-body">
             <div class="menu-card-name">Arroz com Alho</div>
             <p class="menu-card-desc"></p>
@@ -1551,7 +1551,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="porcoes">
+        <div class="menu-card" data-category="porcoes" data-price-id="porcoes-pirao-de-peixe">
           <div class="menu-card-body">
             <div class="menu-card-name">Pirão de Peixe</div>
             <p class="menu-card-desc"></p>
@@ -1562,7 +1562,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="porcoes">
+        <div class="menu-card" data-category="porcoes" data-price-id="porcoes-porcao-de-feijao">
           <div class="menu-card-body">
             <div class="menu-card-name">Porção de Feijão</div>
             <p class="menu-card-desc"></p>
@@ -1573,7 +1573,7 @@
           </div>
         </div>
 
-        <div class="menu-card" data-category="porcoes">
+        <div class="menu-card" data-category="porcoes" data-price-id="porcoes-molho-de-camarao">
           <div class="menu-card-body">
             <div class="menu-card-name">Molho de Camarão</div>
             <p class="menu-card-desc"></p>

@@ -204,13 +204,48 @@ async function loadPrices() {
       if (el && val) el.textContent = 'R$ ' + val;
     }
 
-    if (d.atualizado_em && d.atualizado_por) {
-      const el = document.getElementById('pizza-last-update');
-      if (el) {
-        const date = new Date(d.atualizado_em).toLocaleDateString('pt-BR');
-        el.textContent = '* Preços atualizados em ' + date + ' por ' + d.atualizado_por + '. Confirme os valores no estabelecimento.';
-      }
-    }
+    showLastUpdate('pizza-last-update', d.atualizado_em);
+  } catch (e) {
+    // mantém valores do HTML como fallback
+  }
+}
+
+function showLastUpdate(elId, isoDate) {
+  const el = document.getElementById(elId);
+  if (!el || !isoDate) return;
+  const date = new Date(isoDate);
+  if (isNaN(date)) return;
+  el.textContent = '* Preços atualizados em ' + date.toLocaleDateString('pt-BR') +
+    '. Podem sofrer alterações sazonais, confirme no estabelecimento.';
+}
+
+async function loadCardapio() {
+  try {
+    const res = await fetch('/data/cardapio.json?v=' + Date.now());
+    if (!res.ok) return;
+    const d = await res.json();
+
+    let i18nChanged = false;
+    Object.values(d).forEach(items => {
+      if (!Array.isArray(items)) return;
+      items.forEach(item => {
+        const card = document.querySelector('[data-price-id="' + item.id + '"]');
+        if (!card) return;
+        const name = card.querySelector('.menu-card-name');
+        const price = card.querySelector('.menu-card-price');
+        if (name && item.nome) name.textContent = item.nome;
+        if (price && item.preco) price.textContent = item.preco;
+        if (item.i18n && item.detalhes_pt) {
+          translations.pt[item.i18n] = item.detalhes_pt;
+          translations.en[item.i18n] = item.detalhes_en || item.detalhes_pt;
+          translations.es[item.i18n] = item.detalhes_es || item.detalhes_pt;
+          i18nChanged = true;
+        }
+      });
+    });
+    if (i18nChanged) setLang(currentLang);
+
+    showLastUpdate('salao-last-update', d.atualizado_em);
   } catch (e) {
     // mantém valores do HTML como fallback
   }
@@ -223,4 +258,5 @@ async function loadPrices() {
 document.addEventListener('DOMContentLoaded', () => {
   setLang('pt');
   loadPrices();
+  loadCardapio();
 });
