@@ -15,6 +15,10 @@
       netlifyIdentity.on('init', hideBadge);
       netlifyIdentity.on('open', hideBadge);
     }
+    // O editor só é usado para editar; qualquer outra tela do Decap volta ao painel
+    window.addEventListener('hashchange', () => {
+      if (!/^#\/collections\/[^/]+\/entries\//.test(location.hash)) location.replace('/admin/');
+    });
   </script>
   <style>
     .nicos-back {
